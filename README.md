@@ -1,3 +1,5 @@
+🌐 **English** | [O'zbekcha](README.uz.md)
+
 # E-commerce Sales & Customer Analytics
 
 End-to-end analytics project for an online store selling across the 14 regions of Uzbekistan (Jan 2024 – Dec 2025):
