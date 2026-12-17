@@ -78,6 +78,16 @@ ecommerce-sales-analytics/
 | **RFM** | *Champions* are 22% of customers and 49% of revenue. *At Risk* (18% of customers, ~20% of revenue) is the main churn threat |
 | **Retention** | About **36%** of new customers buy again in the following month |
 
+## Analysis charts (Python)
+
+| Monthly revenue trend | Revenue by category |
+|---|---|
+| ![Monthly trend](images/monthly_trend.png) | ![Category](images/category.png) |
+| **Revenue by region** | **New vs returning customers** |
+| ![Regions](images/regions.png) | ![New vs returning](images/new_vs_returning.png) |
+| **RFM segments** | **Cohort retention** |
+| ![RFM segments](images/rfm_segments.png) | ![Cohort retention](images/cohort_retention.png) |
+
 ## Recommendations
 
 1. **Grow high-margin categories.** Cross-sell Beauty and Fashion to Electronics buyers to lift the overall margin.
