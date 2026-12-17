@@ -1,8 +1,4 @@
--- =====================================================================
--- E-commerce Sales & Customer Analytics
--- 01_schema.sql : database schema (SQLite)
--- Star-like model: customers, products -> orders -> order_items
--- =====================================================================
+
 
 PRAGMA foreign_keys = ON;
 
@@ -12,9 +8,6 @@ DROP TABLE IF EXISTS orders;
 DROP TABLE IF EXISTS products;
 DROP TABLE IF EXISTS customers;
 
--- ---------------------------------------------------------------------
--- Customers
--- ---------------------------------------------------------------------
 CREATE TABLE customers (
     customer_id         INTEGER PRIMARY KEY,
     customer_name       TEXT    NOT NULL,
@@ -26,9 +19,7 @@ CREATE TABLE customers (
     signup_date         DATE    NOT NULL
 );
 
--- ---------------------------------------------------------------------
--- Products
--- ---------------------------------------------------------------------
+
 CREATE TABLE products (
     product_id   INTEGER PRIMARY KEY,
     product_name TEXT NOT NULL UNIQUE,
@@ -39,9 +30,6 @@ CREATE TABLE products (
     unit_cost    REAL NOT NULL CHECK (unit_cost > 0)
 );
 
--- ---------------------------------------------------------------------
--- Orders (one row per order)
--- ---------------------------------------------------------------------
 CREATE TABLE orders (
     order_id       INTEGER PRIMARY KEY,
     customer_id    INTEGER NOT NULL REFERENCES customers (customer_id),
@@ -52,9 +40,7 @@ CREATE TABLE orders (
     shipping_cost  REAL    NOT NULL DEFAULT 0 CHECK (shipping_cost >= 0)
 );
 
--- ---------------------------------------------------------------------
--- Order items (one row per product in an order)
--- ---------------------------------------------------------------------
+
 CREATE TABLE order_items (
     order_item_id INTEGER PRIMARY KEY,
     order_id      INTEGER NOT NULL REFERENCES orders (order_id),
@@ -70,10 +56,7 @@ CREATE INDEX ix_orders_date       ON orders (order_date);
 CREATE INDEX ix_items_order       ON order_items (order_id);
 CREATE INDEX ix_items_product     ON order_items (product_id);
 
--- ---------------------------------------------------------------------
--- Reusable line-level view: revenue / cost / profit per order line.
--- Used by every analysis query and exported as the Power BI fact table.
--- ---------------------------------------------------------------------
+
 CREATE VIEW vw_order_lines AS
 SELECT oi.order_item_id,
        o.order_id,
