@@ -6,6 +6,8 @@ and an interactive **Power BI** dashboard.
 
 `SQL (SQLite)` · `Python` · `pandas` · `NumPy` · `Matplotlib` · `Jupyter` · `Power BI` · `DAX`
 
+📄 **[View the full dashboard as PDF](powerbi/Ecommerce_Dashboard.pdf)** (2 pages, opens in the browser) · 📊 [Power BI file (.pbix)](powerbi/Ecommerce_Dashboard.pbix)
+
 ![Dashboard - Sales Overview](images/dashboard_overview.png)
 
 ![Dashboard - Customers & Operations](images/dashboard_customers.png)
@@ -51,7 +53,8 @@ ecommerce-sales-analytics/
 │   ├── DAX_measures.md             # data model, relationships, DAX measures
 │   ├── ecommerce_theme.json        # custom report theme (colours, fonts, card style)
 │   ├── icons/                      # KPI card icons
-│   └── Ecommerce_Dashboard.pbix    # Power BI report
+│   ├── Ecommerce_Dashboard.pbix    # Power BI report
+│   └── Ecommerce_Dashboard.pdf     # PDF export of the report
 └── images/                         # charts and dashboard screenshots
 ```
 
