@@ -1,0 +1,81 @@
+product_id,product_name,category,subcategory,brand,list_price,unit_cost
+1,Nova Smartphone A5,Electronics,Smartphones,Nova,603.39,497.27
+2,Altair Smartphone B2,Electronics,Smartphones,Altair,301.09,235.67
+3,Vega Smartphone C2,Electronics,Smartphones,Vega,709.17,586.18
+4,Zenit Smartphone D1,Electronics,Smartphones,Zenit,253.44,208.5
+5,Lumo Laptop A4,Electronics,Laptops,Lumo,1447.72,1235.68
+6,Altair Laptop B5,Electronics,Laptops,Altair,412.37,326.49
+7,Altair Laptop C1,Electronics,Laptops,Altair,778.94,609.78
+8,Sirius Laptop D6,Electronics,Laptops,Sirius,1255.38,1000.12
+9,Lumo Headphone A7,Electronics,Headphones,Lumo,227.26,183.37
+10,Nova Headphone B3,Electronics,Headphones,Nova,113.76,96.29
+11,Vega Headphone C2,Electronics,Headphones,Vega,133.61,106.37
+12,Orion Headphone D4,Electronics,Headphones,Orion,88.21,72.99
+13,Sirius Smartwatch A3,Electronics,Smartwatches,Sirius,387.46,312.4
+14,Sirius Smartwatch B4,Electronics,Smartwatches,Sirius,58.38,48.69
+15,Orion Smartwatch C7,Electronics,Smartwatches,Orion,387.07,305.57
+16,Altair Smartwatch D8,Electronics,Smartwatches,Altair,361.51,287.44
+17,Zenit Tablet A7,Electronics,Tablets,Zenit,757.32,638.14
+18,Nova Tablet B2,Electronics,Tablets,Nova,448.44,378.45
+19,Vega Tablet C9,Electronics,Tablets,Vega,460.34,364.71
+20,Orion Tablet D7,Electronics,Tablets,Orion,381.01,314.63
+21,Lumo Cookware A7,Home & Kitchen,Cookware,Lumo,60.49,37.71
+22,Orion Cookware B3,Home & Kitchen,Cookware,Orion,75.62,46.27
+23,Vega Cookware C8,Home & Kitchen,Cookware,Vega,72.25,44.46
+24,Zenit Cookware D1,Home & Kitchen,Cookware,Zenit,67.16,38.06
+25,Altair Small Appliance A6,Home & Kitchen,Small Appliances,Altair,117.56,73.97
+26,Kora Small Appliance B6,Home & Kitchen,Small Appliances,Kora,288.99,180.01
+27,Orion Small Appliance C4,Home & Kitchen,Small Appliances,Orion,195.9,119.69
+28,Sirius Small Appliance D5,Home & Kitchen,Small Appliances,Sirius,135.19,86.67
+29,Orion Home Decor A1,Home & Kitchen,Home Decor,Orion,55.11,33.2
+30,Orion Home Decor B1,Home & Kitchen,Home Decor,Orion,86.26,55.82
+31,Vega Home Decor C6,Home & Kitchen,Home Decor,Vega,89.01,51.91
+32,Lumo Home Decor D1,Home & Kitchen,Home Decor,Lumo,10.69,6.29
+33,Sirius Men's Clothing A9,Fashion,Men's Clothing,Sirius,97.22,46.01
+34,Vega Men's Clothing B5,Fashion,Men's Clothing,Vega,66.21,33.57
+35,Lumo Men's Clothing C9,Fashion,Men's Clothing,Lumo,71.7,36.98
+36,Orion Men's Clothing D6,Fashion,Men's Clothing,Orion,29.47,13.4
+37,Kora Women's Clothing A9,Fashion,Women's Clothing,Kora,141.92,65.83
+38,Altair Women's Clothing B8,Fashion,Women's Clothing,Altair,89.37,46.44
+39,Lumo Women's Clothing C9,Fashion,Women's Clothing,Lumo,79.63,38.59
+40,Vega Women's Clothing D2,Fashion,Women's Clothing,Vega,86.05,42.63
+41,Zenit Shoe A7,Fashion,Shoes,Zenit,156.89,85.0
+42,Nova Shoe B8,Fashion,Shoes,Nova,42.65,21.1
+43,Zenit Shoe C3,Fashion,Shoes,Zenit,107.92,56.99
+44,Lumo Shoe D4,Fashion,Shoes,Lumo,112.13,58.97
+45,Kora Bag A7,Fashion,Bags,Kora,76.85,40.85
+46,Nova Bag B1,Fashion,Bags,Nova,142.93,64.89
+47,Lumo Bag C2,Fashion,Bags,Lumo,46.4,24.54
+48,Nova Bag D1,Fashion,Bags,Nova,48.02,23.64
+49,Sirius Skincare A7,Beauty & Health,Skincare,Sirius,39.57,18.43
+50,Vega Skincare B2,Beauty & Health,Skincare,Vega,67.69,32.3
+51,Vega Skincare C8,Beauty & Health,Skincare,Vega,23.7,10.15
+52,Kora Skincare D7,Beauty & Health,Skincare,Kora,67.62,32.7
+53,Sirius Fragrance A4,Beauty & Health,Fragrances,Sirius,91.54,36.9
+54,Zenit Fragrance B8,Beauty & Health,Fragrances,Zenit,139.39,58.58
+55,Altair Fragrance C3,Beauty & Health,Fragrances,Altair,40.26,20.71
+56,Kora Fragrance D6,Beauty & Health,Fragrances,Kora,87.9,35.24
+57,Nova Personal Care A2,Beauty & Health,Personal Care,Nova,55.8,24.99
+58,Orion Personal Care B7,Beauty & Health,Personal Care,Orion,57.09,27.21
+59,Kora Personal Care C1,Beauty & Health,Personal Care,Kora,52.46,21.58
+60,Sirius Personal Care D3,Beauty & Health,Personal Care,Sirius,13.53,6.85
+61,Sirius Fitness Equipment A4,Sports & Outdoors,Fitness Equipment,Sirius,195.7,122.95
+62,Zenit Fitness Equipment B1,Sports & Outdoors,Fitness Equipment,Zenit,124.66,73.51
+63,Zenit Fitness Equipment C5,Sports & Outdoors,Fitness Equipment,Zenit,272.92,176.77
+64,Lumo Fitness Equipment D8,Sports & Outdoors,Fitness Equipment,Lumo,302.52,189.78
+65,Orion Sportswear A9,Sports & Outdoors,Sportswear,Orion,64.4,39.22
+66,Sirius Sportswear B2,Sports & Outdoors,Sportswear,Sirius,46.67,29.46
+67,Nova Sportswear C8,Sports & Outdoors,Sportswear,Nova,46.55,30.18
+68,Lumo Sportswear D4,Sports & Outdoors,Sportswear,Lumo,48.89,27.72
+69,Kora Camping A6,Sports & Outdoors,Camping,Kora,105.56,61.36
+70,Zenit Camping B5,Sports & Outdoors,Camping,Zenit,107.42,62.04
+71,Nova Camping C2,Sports & Outdoors,Camping,Nova,24.23,15.27
+72,Nova Camping D1,Sports & Outdoors,Camping,Nova,70.05,41.5
+73,Altair Book A7,Books & Stationery,Books,Altair,28.89,18.77
+74,Zenit Book B7,Books & Stationery,Books,Zenit,25.02,17.68
+75,Kora Book C7,Books & Stationery,Books,Kora,27.4,16.76
+76,Vega Book D9,Books & Stationery,Books,Vega,19.72,12.21
+77,Nova Stationery A7,Books & Stationery,Stationery,Nova,9.13,6.47
+78,Zenit Stationery B8,Books & Stationery,Stationery,Zenit,3.36,2.1
+79,Sirius Stationery C9,Books & Stationery,Stationery,Sirius,21.8,15.11
+80,Zenit Stationery D9,Books & Stationery,Stationery,Zenit,23.25,16.53
