@@ -53,7 +53,6 @@ ecommerce-sales-analytics/
 ├── powerbi/
 │   ├── data/                       # star schema for Power BI (fact + dimensions)
 │   ├── DAX_measures.md             # data model, relationships, DAX measures
-│   ├── ecommerce_theme.json        # custom report theme (colours, fonts, card style)
 │   ├── icons/                      # KPI card icons
 │   ├── Ecommerce_Dashboard.pbix    # Power BI report
 │   └── Ecommerce_Dashboard.pdf     # PDF export of the report

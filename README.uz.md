@@ -53,7 +53,6 @@ ecommerce-sales-analytics/
 ├── powerbi/
 │   ├── data/                       # Power BI uchun star schema (fact + dimension jadvallar)
 │   ├── DAX_measures.md             # ma'lumotlar modeli, bog'lanishlar, DAX formulalar
-│   ├── ecommerce_theme.json        # hisobot uchun maxsus mavzu (ranglar, shriftlar, kartochka uslubi)
 │   ├── icons/                      # KPI kartochka ikonlari
 │   ├── Ecommerce_Dashboard.pbix    # Power BI hisoboti
 │   └── Ecommerce_Dashboard.pdf     # hisobotning PDF nusxasi

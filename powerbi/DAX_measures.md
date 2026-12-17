@@ -92,4 +92,4 @@ Formats: currency `$#,0` for revenue/profit/AOV, percentage with 1 decimal for t
 
 ## Theme
 
-Import `powerbi/ecommerce_theme.json` (Design → Import theme): navy `#1F4E79`, orange `#F28C28`, teal `#2BA3A8`, light page background `#EEF3F8`, rounded white cards.
+Custom report theme (built into the .pbix): navy `#1F4E79`, orange `#F28C28`, teal `#2BA3A8`, light page background `#EEF3F8`, rounded white cards.
